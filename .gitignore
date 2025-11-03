@@ -1,0 +1,12 @@
+#Python
+
+pycache/
+*.pyc
+*.egg-info/
+venv/
+.venv/
+
+#Environment and Data Files
+
+persona-*.txt
+chat_history.db

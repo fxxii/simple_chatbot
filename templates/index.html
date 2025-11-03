@@ -1,0 +1,25 @@
+<html>
+  <head>
+    <link
+      rel="stylesheet"
+      href="{{url_for('static', filename ='css/style.css')}}"
+    />
+  </head>
+
+  <body>
+    <!-- https://codepen.io/oieusouamiguel/pen/vbRrLm -->
+    <h1>Hello Chatbot!</h1>
+    <div class="chat">
+      <div class="messages">
+        <ul class="message-list">
+          <li class="message-item item-primary">Bot says: Hello</li>
+        </ul>
+        <div class="message-input">
+          <input type="text" placeholder="Type your message..." />
+          <button type="button" class="btn">Send</button>
+        </div>
+      </div>
+    </div>
+    <script src="{{url_for('static', filename='js/main.js')}}"></script>
+  </body>
+</html>

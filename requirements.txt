@@ -1,0 +1,11 @@
+flask
+openai
+edge-tts
+pydub
+markdown2
+coqui-tts
+
+--index-url https://download.pytorch.org/whl/cu128
+torch 
+torchvision 
+torchaudio
